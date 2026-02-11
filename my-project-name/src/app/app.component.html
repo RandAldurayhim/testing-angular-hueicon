@@ -1,0 +1,9 @@
+<h1>HugeIcons Gallery</h1>
+<div class="icon-grid">
+  @for (item of icons; track item.name) {
+    <div class="icon-card">
+      <hugeicons-icon [icon]="item.icon" [strokeWidth]="1.5" [size]="32" color="#333" />
+      <span class="icon-name">{{ item.name }}</span>
+    </div>
+  }
+</div>
